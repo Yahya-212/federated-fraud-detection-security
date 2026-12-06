@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470">
+  <rect width="840" height="470" fill="#FFFFFF" rx="8"/>
+  <rect x="0.5" y="0.5" width="839" height="469" fill="none" stroke="#E2E8F0" rx="8"/>
+  <text x="420.0" y="34" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Fig. 3 — Correction de l&#x27;hétérogénéité locale (E = [1, 2, 3])</text>
+  <text x="420.0" y="54" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" fill="#475569">Comparaison du Recall (%) par type de fraude : FedAvg vs FedNova vs Hybride FedProx+FedNova</text>
+  <line x1="76.0" y1="402.0" x2="804.0" y2="402.0" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="66.0" y="406.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">0%</text>
+  <line x1="76.0" y1="348.0" x2="804.0" y2="348.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="66.0" y="352.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">20%</text>
+  <line x1="76.0" y1="294.0" x2="804.0" y2="294.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="66.0" y="298.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">40%</text>
+  <line x1="76.0" y1="240.0" x2="804.0" y2="240.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="66.0" y="244.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">60%</text>
+  <line x1="76.0" y1="186.0" x2="804.0" y2="186.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="66.0" y="190.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">80%</text>
+  <line x1="76.0" y1="132.0" x2="804.0" y2="132.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="66.0" y="136.0" text-anchor="end" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">100%</text>
+  <line x1="76.0" y1="132.0" x2="76.0" y2="402.0" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="22" y="267.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="#334155" transform="rotate(-90 22 267.0)">Recall (%)</text>
+  <rect x="112.5" y="70.0" width="13" height="13" rx="2.5" fill="#64748B"/>
+  <text x="131.5" y="81.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">FedAvg</text>
+  <rect x="317.5" y="70.0" width="13" height="13" rx="2.5" fill="#2563EB"/>
+  <text x="336.5" y="81.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">FedNova</text>
+  <rect x="522.5" y="70.0" width="13" height="13" rx="2.5" fill="#7C3AED"/>
+  <text x="541.5" y="81.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B">Hybride FedProx+FedNova</text>
+  <rect x="98.2" y="189.4" width="41.9" height="212.6" rx="3" fill="#64748B"/>
+  <text x="119.1" y="184.4" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748B">78.7%</text>
+  <rect x="146.1" y="138.6" width="41.9" height="263.4" rx="3" fill="#2563EB"/>
+  <text x="167.0" y="133.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2563EB">97.5%</text>
+  <rect x="193.9" y="136.3" width="41.9" height="265.7" rx="3" fill="#7C3AED"/>
+  <text x="214.9" y="131.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7C3AED">98.4%</text>
+  <text x="167.0" y="422.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Fraude A</text>
+  <text x="167.0" y="437.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Client 1 (E = 1 époque)</text>
+  <rect x="280.2" y="171.6" width="41.9" height="230.4" rx="3" fill="#64748B"/>
+  <text x="301.1" y="166.6" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748B">85.3%</text>
+  <rect x="328.1" y="176.2" width="41.9" height="225.8" rx="3" fill="#2563EB"/>
+  <text x="349.0" y="171.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2563EB">83.6%</text>
+  <rect x="375.9" y="174.4" width="41.9" height="227.6" rx="3" fill="#7C3AED"/>
+  <text x="396.9" y="169.4" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7C3AED">84.3%</text>
+  <text x="349.0" y="422.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Fraude B</text>
+  <text x="349.0" y="437.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Client 2 (E = 2 époques)</text>
+  <rect x="462.2" y="287.0" width="41.9" height="115.0" rx="3" fill="#64748B"/>
+  <text x="483.1" y="282.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748B">42.6%</text>
+  <rect x="510.1" y="301.4" width="41.9" height="100.6" rx="3" fill="#2563EB"/>
+  <text x="531.0" y="296.4" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2563EB">37.3%</text>
+  <rect x="557.9" y="305.3" width="41.9" height="96.7" rx="3" fill="#7C3AED"/>
+  <text x="578.9" y="300.3" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7C3AED">35.8%</text>
+  <text x="531.0" y="422.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Fraude C</text>
+  <text x="531.0" y="437.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Client 3 (E = 3 époques)</text>
+  <rect x="644.2" y="208.5" width="41.9" height="193.5" rx="3" fill="#64748B"/>
+  <text x="665.1" y="203.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#64748B">71.7%</text>
+  <rect x="692.1" y="194.7" width="41.9" height="207.3" rx="3" fill="#2563EB"/>
+  <text x="713.0" y="189.7" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2563EB">76.8%</text>
+  <rect x="739.9" y="194.2" width="41.9" height="207.8" rx="3" fill="#7C3AED"/>
+  <text x="760.9" y="189.2" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#7C3AED">77.0%</text>
+  <text x="713.0" y="426.0" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Recall Global (A + B + C)</text>
+  <rect x="77.0" y="94" width="180" height="22" rx="4" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="167.0" y="109" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1D4ED8">+18,8 à +19,7 pts sur Client 1</text>
+</svg>
